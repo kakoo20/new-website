@@ -5,9 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Présentation - Système de Radar à Ultrasons</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <meta name="description" content="Présentation du radar à ultrasons Arduino : algorithme, code source, défis du servomoteur et perspectives.">
+    <link rel="canonical" href="https://studytechbejaia.vercel.app/presentation.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Présentation - Système de Radar à Ultrasons">
+    <meta property="og:description" content="Présentation du radar à ultrasons Arduino : algorithme, code source, défis du servomoteur et perspectives.">
+    <meta property="og:url" content="https://studytechbejaia.vercel.app/presentation.html">
+    <meta property="og:image" content="https://studytechbejaia.vercel.app/circuit.png">
+    <link rel="stylesheet" href="style.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <style>
         body { overflow-x: hidden; background-color: #050505; }
         #canvas-container {
@@ -16,6 +23,8 @@
             z-index: -1; opacity: 0.6;
         }
     </style>
+<style>.lang-btn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid #00A8CC;background:#050505;color:#00A8CC;font-weight:bold;cursor:pointer}</style>
+<script defer src="lang.js"></script>
 </head>
 
 <body>
@@ -23,7 +32,7 @@
 
     <header class="presentation-header">
         <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Retour</a>
-        <h1>Presentation</h1>
+        <h1>Présentation</h1>
     </header>
     <section class="presentation-section">
         <div class="content-box wide-box">
@@ -196,7 +205,7 @@
 </section>
     
 
-    <script src="presentation.js"></script>
+    <script defer src="presentation.js?v=3"></script>
     <section class="presentation-section">
     <div class="content-box wide-box thank-you-section">
         <h2 class="thank-you-title">Merci de votre attention</h2>

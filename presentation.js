@@ -1,4 +1,12 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Le texte s'affiche meme si la 3D echoue
+    const reveal = () => document.querySelectorAll('.presentation-section').forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.9) el.classList.add('is-visible');
+    });
+    window.addEventListener('scroll', reveal, { passive: true });
+    reveal();
+    if (!window.THREE) return;
+
     // Scene setup
     const scene = new THREE.Scene();
     scene.fog = new THREE.FogExp2(0x050505, 0.05); // Neon fog
@@ -10,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     renderer.setSize(window.innerWidth, window.innerHeight);
-    renderer.setPixelRatio(window.devicePixelRatio);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     document.getElementById('canvas-container').appendChild(renderer.domElement);
 
     // Grid Helper (optional, for visual reference or "ground")
@@ -63,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Populate the board
-    for (let i = 0; i < 50; i++) {
+    for (let i = 0; i < (window.innerWidth < 768 ? 25 : 50); i++) {
         const x = (Math.random() - 0.5) * 40;
         const z = (Math.random() - 0.5) * 100 - 20; // Spread along Z axis
         const type = Math.random();
@@ -130,7 +138,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Animation Loop
     function animate() {
-        requestAnimationFrame(animate);
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) requestAnimationFrame(animate);
 
         // Move camera based on scroll
         // Fly through the circuit board along negative Z

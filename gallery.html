@@ -4,8 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Galerie - STUDYTECH Béjaia</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Photos du prototype de radar à ultrasons Arduino réalisé à l’Université de Béjaïa.">
+    <link rel="canonical" href="https://studytechbejaia.vercel.app/gallery.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Galerie - STUDYTECH Béjaia">
+    <meta property="og:description" content="Photos du prototype de radar à ultrasons Arduino réalisé à l’Université de Béjaïa.">
+    <meta property="og:url" content="https://studytechbejaia.vercel.app/gallery.html">
+    <meta property="og:image" content="https://studytechbejaia.vercel.app/circuit.png">
+    <link rel="stylesheet" href="style.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>.lang-btn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid #00A8CC;background:#050505;color:#00A8CC;font-weight:bold;cursor:pointer}</style>
+<script defer src="lang.js"></script>
 </head>
 <body style="background: #0a0a0a; color: white;"> <nav class="navbar">
         <div class="logo">
@@ -20,16 +29,16 @@
 
     <main style="padding: 120px 20px; max-width: 1200px; margin: 0 auto;">
         
-        <h2 style="text-align: center; color: #00a8cc; margin-bottom: 40px; font-size: 2.5rem;">
+        <h1 style="text-align: center; color: #00a8cc; margin-bottom: 40px; font-size: 2.5rem;">
             <i class="fas fa-camera"></i> Galerie du Projet
-        </h2>
+        </h1>
 
         <div class="project-gallery">
             
             <div class="gallery-card">
                 <div class="image-wrapper">
-                    <img src="images/photo1.jpg" alt="Photo 1">
-                    <button class="mini-zoom-btn" onclick="zoom(this)">
+                    <img loading="lazy" src="images/photo1.jpg" alt="Photo 1">
+                    <button class="mini-zoom-btn" type="button" aria-label="Agrandir la photo" onclick="zoom(this)">
             <i class="fas fa-search-plus"></i>
         </button>
                 </div>
@@ -37,8 +46,8 @@
 
             <div class="gallery-card">
                 <div class="image-wrapper">
-                    <img src="images/photo2.jpg" alt="Photo 2">
-                    <button class="mini-zoom-btn" onclick="zoom(this)">
+                    <img loading="lazy" src="images/photo2.jpg" alt="Photo 2">
+                    <button class="mini-zoom-btn" type="button" aria-label="Agrandir la photo" onclick="zoom(this)">
             <i class="fas fa-search-plus"></i>
         </button>
                 </div>
@@ -46,8 +55,8 @@
 
             <div class="gallery-card">
                 <div class="image-wrapper">
-                    <img src="images/photo3.jpg" alt="Photo 3">
-                    <button class="mini-zoom-btn" onclick="zoom(this)">
+                    <img loading="lazy" src="images/photo3.jpg" alt="Photo 3">
+                    <button class="mini-zoom-btn" type="button" aria-label="Agrandir la photo" onclick="zoom(this)">
             <i class="fas fa-search-plus"></i>
         </button>
                 </div>
@@ -55,8 +64,8 @@
 
             <div class="gallery-card">
                 <div class="image-wrapper">
-                    <img src="images/photo4.jpg" alt="Photo 4">
-                    <button class="mini-zoom-btn" onclick="zoom(this)">
+                    <img loading="lazy" src="images/photo4.jpg" alt="Photo 4">
+                    <button class="mini-zoom-btn" type="button" aria-label="Agrandir la photo" onclick="zoom(this)">
             <i class="fas fa-search-plus"></i>
         </button>
                 </div>
@@ -64,8 +73,8 @@
 
             <div class="gallery-card">
                 <div class="image-wrapper">
-                    <img src="images/photo5.jpg" alt="Photo 5">
-                    <button class="mini-zoom-btn" onclick="zoom(this)">
+                    <img loading="lazy" src="images/photo5.jpg" alt="Photo 5">
+                    <button class="mini-zoom-btn" type="button" aria-label="Agrandir la photo" onclick="zoom(this)">
             <i class="fas fa-search-plus"></i>
         </button>
                 </div>
@@ -73,8 +82,8 @@
 
             <div class="gallery-card">
                 <div class="image-wrapper">
-                    <img src="images/photo6.jpg" alt="Photo 6">
-                    <button class="mini-zoom-btn" onclick="zoom(this)">
+                    <img loading="lazy" src="images/photo6.jpg" alt="Photo 6">
+                    <button class="mini-zoom-btn" type="button" aria-label="Agrandir la photo" onclick="zoom(this)">
             <i class="fas fa-search-plus"></i>
         </button>
                 </div>
@@ -82,8 +91,8 @@
 
             <div class="gallery-card">
                 <div class="image-wrapper">
-                    <img src="images/photo7.jpg" alt="Photo 7">
-                    <button class="mini-zoom-btn" onclick="zoom(this)">
+                    <img loading="lazy" src="images/photo7.jpg" alt="Photo 7">
+                    <button class="mini-zoom-btn" type="button" aria-label="Agrandir la photo" onclick="zoom(this)">
             <i class="fas fa-search-plus"></i>
         </button>
                 </div>
@@ -91,8 +100,8 @@
 
             <div class="gallery-card">
                 <div class="image-wrapper">
-                    <img src="images/photo8.jpg" alt="Photo 8">
-                    <button class="mini-zoom-btn" onclick="zoom(this)">
+                    <img loading="lazy" src="images/photo8.jpg" alt="Photo 8">
+                    <button class="mini-zoom-btn" type="button" aria-label="Agrandir la photo" onclick="zoom(this)">
             <i class="fas fa-search-plus"></i>
         </button>
                 </div>
@@ -101,9 +110,10 @@
             </div>
     </main>
 <div id="lightbox" onclick="this.style.display='none'">
-    <img id="lightbox-img" src="">
+    <img id="lightbox-img" alt="Photo agrandie">
 </div>
 <script>
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('lightbox').style.display = 'none'; });
     function zoom(btn) {
         // 1. Find the lightbox elements
         const lightbox = document.getElementById('lightbox');

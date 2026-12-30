@@ -5,7 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Schéma du Circuit - Système de Radar</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <meta name="description" content="Schéma de câblage du radar à ultrasons : Arduino UNO, HC-SR04, servomoteur, LEDs et buzzer.">
+    <link rel="canonical" href="https://studytechbejaia.vercel.app/circuit_view.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Schéma du Circuit - Système de Radar">
+    <meta property="og:description" content="Schéma de câblage du radar à ultrasons : Arduino UNO, HC-SR04, servomoteur, LEDs et buzzer.">
+    <meta property="og:url" content="https://studytechbejaia.vercel.app/circuit_view.html">
+    <meta property="og:image" content="https://studytechbejaia.vercel.app/circuit.png">
+    <link rel="stylesheet" href="style.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body {
@@ -171,10 +178,20 @@
             border-top: 1px solid rgba(0, 168, 204, 0.2);
             padding-top: 10px;
         }
+        @media (max-width:768px){
+            body{padding:72px 12px 20px;justify-content:flex-start}
+            .back-btn{top:12px;left:12px;font-size:1rem}
+            .image-container{max-width:100%}
+            .controls{position:static;transform:none;justify-content:center;padding:8px;background:#050505}
+            .color-guide-box{width:100%;box-sizing:border-box;padding:14px}
+        }
     </style>
+<style>.lang-btn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid #00A8CC;background:#050505;color:#00A8CC;font-weight:bold;cursor:pointer}</style>
+<script defer src="lang.js"></script>
 </head>
 
 <body>
+    <h1 class="sr-only">Schéma du circuit du radar à ultrasons</h1>
     <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Retour</a>
 
     <div class="image-container" id="imgContainer">

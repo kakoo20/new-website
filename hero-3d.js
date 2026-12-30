@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const camera = new THREE.PerspectiveCamera(75, container.offsetWidth / container.offsetHeight, 0.1, 1000);
     const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
     
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     renderer.setSize(container.offsetWidth, container.offsetHeight);
     container.appendChild(renderer.domElement);
 
@@ -41,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Animation Loop
     function animate() {
-        requestAnimationFrame(animate);
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) requestAnimationFrame(animate);
         
         // Rotate sphere
         sphere.rotation.y += 0.003;
